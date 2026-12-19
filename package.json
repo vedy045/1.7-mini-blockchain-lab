@@ -1,0 +1,10 @@
+{
+  "name": "mini-blockchain-lab",
+  "version": "1.0.0",
+  "description": "Educational JavaScript mini-blockchain with tamper detection and proof of work",
+  "main": "src/miniblockchain.js",
+  "scripts": {
+    "start": "node src/miniblockchain.js"
+  },
+  "license": "MIT"
+}
