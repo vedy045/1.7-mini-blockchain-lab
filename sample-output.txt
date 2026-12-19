@@ -1,0 +1,21 @@
+1. BUILD AND VALIDATE A MINI-BLOCKCHAIN
+Mined block 1: nonce=1872, time=7.806 ms
+Mined block 2: nonce=1829, time=7.230 ms
+Mined block 3: nonce=7234, time=18.389 ms
+Block 0 | nonce=0 | hash=e58b301d812f520d... | previous=0...
+Block 1 | nonce=1872 | hash=000dad58c675172c... | previous=e58b301d812f520d...
+Block 2 | nonce=1829 | hash=000019ccb7c3fdab... | previous=000dad58c675172c...
+Block 3 | nonce=7234 | hash=0009db871072601f... | previous=000019ccb7c3fdab...
+Chain valid before tampering: true
+
+2. TAMPER WITH BLOCK 2
+Chain valid after tampering: false
+
+3. MERKLE ROOT EXTENSION
+Merkle root: ae1733015023880cabc4db0ba5ee0f0837253be82065a74136966b6200c82c19
+
+PROOF-OF-WORK BENCHMARK (average of 3 trials)
+Difficulty | Average time (ms) | Average nonce
+3          | 2.367 | 1838
+4          | 19.202 | 15062
+5          | 3846.887 | 2398351
